@@ -1,3 +1,0 @@
-C:/Users/asus/Desktop/SeymaTohlu_UMLKodUyumluSonHal/build/CMakeFiles/devh.dir
-C:/Users/asus/Desktop/SeymaTohlu_UMLKodUyumluSonHal/build/CMakeFiles/edit_cache.dir
-C:/Users/asus/Desktop/SeymaTohlu_UMLKodUyumluSonHal/build/CMakeFiles/rebuild_cache.dir
